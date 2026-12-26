@@ -1,0 +1,11 @@
+{
+  "name": "parenting-digest-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-app.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  }
+}
